@@ -30,6 +30,7 @@
 | [0268-missing-number](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0704-binary-search) |
 | [0997-find-the-town-judge](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0997-find-the-town-judge) |
@@ -51,6 +52,7 @@
 | [0268-missing-number](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0645-set-mismatch) |
 | [0997-find-the-town-judge](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0997-find-the-town-judge) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -103,6 +105,7 @@
 | [0225-implement-stack-using-queues](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0496-next-greater-element-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -192,4 +195,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/umanktiwari00-cmd/DSA-with-Umank/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
